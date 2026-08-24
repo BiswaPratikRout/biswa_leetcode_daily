@@ -1,2 +1,0 @@
-# Welcome
-print("Hello World!")
